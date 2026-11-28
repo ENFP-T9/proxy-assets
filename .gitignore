@@ -1,0 +1,44 @@
+# 系统 / 编辑器垃圾文件
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+*~
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 临时文件
+*.tmp
+*.bak
+tmp/
+
+# 密钥与私密配置 —— 本仓库公开，绝不提交
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+id_rsa*
+id_ed25519*
+*.ovpn
+wg*.conf
+*wireguard*.conf
+secrets*
+*secret*
+*.local.*
+# 个人代理配置（可能含订阅链接、密码、内网地址）
+*.conf
+*.sgmodule.local
+*.yaml.local
+config.yaml
+config.yml
+profiles/
+subscriptions/

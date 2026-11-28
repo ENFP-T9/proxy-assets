@@ -1,0 +1,45 @@
+MIT License
+
+Copyright (c) 2026 ENFP-T9
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+Scope / 适用范围
+
+The MIT License above applies to the scripts (scripts/) and the
+documentation text (README.md).
+
+The icon images (icons/*.png) are NOT all claimed to be original artwork of
+this repository: some of them originally come from public icon sets and are used here only to label personal proxy policy groups. The
+MIT License above does not grant any rights in third-party logos or
+trademarks that those icons may depict. docs/preview.png is a collage of
+these same icons.
+
+National flags depict public symbols. Icons for companies and services are
+NOT official logos, and this repository claims no affiliation with,
+endorsement by, or trademark license from any of those companies. All
+trademarks belong to their respective owners; use those icons only for
+nominative purposes such as labelling a proxy policy group.
+
+上方 MIT 许可适用于脚本（scripts/）与文档文字（README.md）。
+图标（icons/*.png）不声称全部为本仓库原创作品；部分图标最初来自公开图标集，
+仅用于个人策略组标注。MIT 许可不授予图标所涉第三方 Logo 或商标的任何权利。
+docs/preview.png 是这些图标的拼贴。国旗属于公共象征。品牌图标并非官方 Logo，
+本仓库与相关公司无关联，亦未获得官方授权；商标归各自权利人所有。
