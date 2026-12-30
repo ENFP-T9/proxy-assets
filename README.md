@@ -2,7 +2,7 @@
 
 公开的**策略组图标与脚本库**，供 Surge / Stash / OpenClash / Clash Verge 等通过 raw 链接直接引用。
 
-- 图标：`icons/<Name>.png`，共 24 个。
+- 图标：`icons/<Name>.png`，共 25 个。
 - 脚本：`scripts/surge/home-panel.js`，Surge 家庭服务可达性面板。
 - 本仓库**不含**任何订阅链接、密码、密钥或内网地址。
 
@@ -38,7 +38,7 @@ proxy-groups:
 
 ## 图标清单
 
-共 24 个。
+共 25 个。
 
 | 预览 | 文件 | 用途（对应策略组） | 来源 |
 | --- | --- | --- | --- |
@@ -55,6 +55,7 @@ proxy-groups:
 | <img src="icons/GrokBot.png" width="32" alt="GrokBot"> | `GrokBot.png` | Grok | [lobehub/lobe-icons](https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-png/light/grokbot.png) 的 `grokbot.png`，白底圆形版本（[处理链接](https://wsrv.nl/?url=raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-png/light/grokbot.png&w=256&h=256&fit=contain&cbg=white&bg=white&mask=circle&output=png)） |
 | <img src="icons/Hong_Kong.png" width="32" alt="Hong_Kong"> | `Hong_Kong.png` | 香港节点 | [Koolson/Qure](https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png) |
 | <img src="icons/Japan.png" width="32" alt="Japan"> | `Japan.png` | 日本节点 | [Koolson/Qure](https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png) |
+| <img src="icons/Muse.png" width="32" alt="Muse"> | `Muse.png` | Muse | [lobehub/lobe-icons](https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-png/light/muse-color.png) 的 `muse-color.png`，裁掉空白后等比缩放、居中放进 256×256 透明底 |
 | <img src="icons/PikPak.png" width="32" alt="PikPak"> | `PikPak.png` | PikPak | [fmz200/wool_scripts](https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/PikPak.png) |
 | <img src="icons/PlayStation.png" width="32" alt="PlayStation"> | `PlayStation.png` | PlayStation | [Koolson/Qure](https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/PlayStation.png) |
 | <img src="icons/Proxy.png" width="32" alt="Proxy"> | `Proxy.png` | 主代理 / 节点选择 | [Koolson/Qure](https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Proxy.png) |
@@ -72,7 +73,7 @@ proxy-groups:
 图标尺寸并不统一：
 
 - 多数为 144×144；
-- 256×256：`Claude.png`、`GrokBot.png`、`GrokBot-Gray.png`、`Ubisoft.png`；
+- 256×256：`Claude.png`、`GrokBot.png`、`GrokBot-Gray.png`、`Muse.png`、`Ubisoft.png`；
 - 512×512：`Speedtest.png`、`Spotify.png`、`Tailscale.png`；
 - 108×108：`Amy.png`、`AppleTV.png`、`PikPak.png`。
 
